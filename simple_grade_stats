@@ -1,0 +1,28 @@
+"""
+simple_grade_stats.py
+A basic NumPy script for college assignment.
+Calculates simple statistics on student grades.
+"""
+
+import numpy as np
+
+# Sample student grades (0-100 scale)
+grades = np.array([78, 85, 92, 65, 79, 88, 95, 72, 81, 87])
+
+# Calculate statistics
+mean = np.mean(grades)
+median = np.median(grades)
+std_dev = np.std(grades)
+max_grade = np.max(grades)
+min_grade = np.min(grades)
+
+# Print results
+print("\n📊 Student Grade Statistics")
+print("==========================")
+print(f"Grades: {grades}")
+print(f"Mean: {mean:.1f}")
+print(f"Median: {median:.1f}")
+print(f"Standard Deviation: {std_dev:.2f}")
+print(f"Highest Score: {max_grade}")
+print(f"Lowest Score: {min_grade}")
+print("==========================\n")
